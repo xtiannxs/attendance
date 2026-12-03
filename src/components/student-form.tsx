@@ -104,23 +104,23 @@ export default function StudentForm({
         }}
       >
         <label>
-          Last name
-          <input
-            name="last_name"
-            required
-            maxLength={100}
-            defaultValue={names.lastName}
-            autoComplete="off"
-            autoFocus
-          />
-        </label>
-        <label>
           First name
           <input
             name="first_name"
             required
             maxLength={100}
             defaultValue={names.firstName}
+            autoComplete="off"
+            autoFocus
+          />
+        </label>
+        <label>
+          Last name
+          <input
+            name="last_name"
+            required
+            maxLength={100}
+            defaultValue={names.lastName}
             autoComplete="off"
           />
         </label>
